@@ -1,0 +1,4 @@
+This is a channel of versatile Hindi/Urdu Poetry and music of different types- Love, Devotional, Bhajans and Motivational song music and song lyrics. If you are a true lover of  devotional music and lyrics then you will definitely cherish the writings and musical compositions of Pawas also. 
+Pawas( [Pawas Music & Lyrics](https://www.youtube.com/@pawas336/)) writes  Hindi and Urdu poems of different genres ( Romantic, Love, Sadness, Gloomy, Happiness, Motivational, Inspirational, Devotional poems and Shayri) and composes different type of songs. He is releasing his first musical album of Lord  Krishna Songs and Bhajans in March 23. Please subscribe to the channel to enjoy premium quality lyrics and music.
+
+![](https://yt3.googleusercontent.com/FiEysRAE7tjmK2jfyGVBljtDiEnMlSVQL6K29JDtbyyHBy1B4Q6Bl7HDesL2bIxHkxqGEobLrg=s176-c-k-c0x00ffffff-no-rj)
